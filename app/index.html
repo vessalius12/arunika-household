@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arunika Household — Household Budget</title>
+<meta name="description" content="Arunika Household: an offline household budget site. Track income, spending, envelopes, bills, goals, debts, assets and savings, all stored locally in your browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="views.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard"><span class="brand-mark">A</span> Arunika Household</a>
+  <p class="topbar-sub">November 2026 &middot; USD &middot; Stored only in this browser</p>
+</header>
+<div class="layout">
+  <nav class="sidenav" aria-label="Sections">
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/envelopes" data-nav="envelopes">Envelopes</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/bills" data-nav="bills">Bills</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/debts" data-nav="debts">Debts</a>
+    <a href="#/assets" data-nav="assets">Assets</a>
+    <a href="#/investments" data-nav="investments">Investments</a>
+    <a href="#/savings" data-nav="savings">Savings</a>
+    <a href="#/income" data-nav="income">Income</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+    <a href="#/recurring" data-nav="recurring">Recurring</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <a href="#/import-export" data-nav="import-export">Import / Export</a>
+  </nav>
+  <main id="app" class="content"></main>
+</div>
+<footer class="footer">Arunika Household &middot; Your money stays on your device. No account, no network, no ads.</footer>
+<noscript><p class="noscript">Arunika Household needs JavaScript to manage your budget.</p></noscript>
+</body>
+</html>
